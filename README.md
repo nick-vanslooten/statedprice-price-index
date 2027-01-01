@@ -87,6 +87,8 @@ Full methodology: https://statedprice.com/price-index#methodology
 
 ## Citation
 
+Cite this dataset: Zenodo DOI [10.5281/zenodo.25869282](https://doi.org/10.5281/zenodo.25869282) (December 2026 snapshot).
+
 ```bibtex
 @misc{statedprice_price_index_2026_12,
   title        = {StatedPrice Local Service Price Index (December 2026)},
